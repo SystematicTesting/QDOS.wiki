@@ -4,7 +4,7 @@ QDOS is a test automation framework developed on top of Selenium API. It is used
 # What it does?
 QDOS Framework automates testing for websites on market standard internet browsers. Main idea of this framework is to eliminate the technical skills required to automate any website on market standard browsers, which also means that any Manual Tester can use this framework and automate the testing of their website. 
 
-> "Manual Tester can be converted to Automation Tester via QDOS - framework."<
+> "Manual Tester can be converted to Automation Tester via QDOS - framework."
 
 Since Manual Testers can be converted to Automation Tester, this framework can help many organisation to save cost around testing and can help Manual testers who can earn the wages of Automation Tester.
 
