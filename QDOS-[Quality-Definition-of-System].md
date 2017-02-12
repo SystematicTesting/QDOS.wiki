@@ -16,4 +16,14 @@ QDOS Framework is very simple and easy to configure. A tester only need to write
 Tester will notice that Uploaded Test Suite is running on their local system and live report is published on QDOS Console.
 
 # Who can use it?
+QDOS is an open source framework and any tester can use and extend it.
 
+Skills required to use QDOS Framework:
+- Microsoft Excel
+- Knowledge of identifying elements on HTML Page.
+That's it.
+
+Skills required to extend QDOS Framework:
+- Java
+- Selenium Web Driver
+- Maven
