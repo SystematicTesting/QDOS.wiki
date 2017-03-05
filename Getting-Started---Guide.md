@@ -61,11 +61,22 @@ Below are the steps to "Add Version" of "Test Catalog" in a Site:
 
 ### 4. Install latest JAVA 1.8 in your local machine.
 
-Some Steps.
+To install Java 8 runtime environment or Java 8 SDK in your local system, follow the standard steps listed on Oracle Website.
 
 ### 5. Download QDOS.jar from QDOS Console.
 
-Some Steps.
+There are two ways to get the QDOS.jar file which will ultimately execute test cases defined in the "Test Catalog" Version of Site.
+
+1. Download the QDOS.jar file from the QDOS Console from Top Menu Bar which has menu item "Download QDOS".
+2. Checkout the source code from this github repository and follow below steps:
+
+    * Install Java 8 SDK in your local system.
+    * Install Maven 3.x in your local system.
+    * Checkout codebase from [Github Repository](https://github.com/SystematicTesting/QDOS)
+    * Open terminal or command prompt.
+    * Go to project directory which contains pom.xml file and fire command "mvn clean install".
+    * Once build is success, simply go to the target directory of QDOS client like "/st-qdos-client/target", you will notice jar file with dependencies has been created for you. For example : st-qdos-client-<version>-jar-with-dependencies.jar
+    * Run command "java -jar st-qdos-client-<version>-jar-with-dependencies.jar" in your terminal or command prompt, QDOS will start working.
 
 ### 6. Execute Version of Test Catalog via QDOS.jar
 
