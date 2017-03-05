@@ -6,7 +6,7 @@ To quickly start using QDOS framework or to see it working, follow the below ste
 2. Add Site - after login in QDOS Console.
 3. Add Version of Test Catalog and Test Suites in it.
 4. Install latest JAVA 1.8 in your local machine.
-5. Download QDOS.jar from QDOS Console.
+5. Get QDOS.jar file.
 6. Execute Version of Test Catalog via QDOS.jar
 7. Verify Test Execution Report in QDOS Console.
 
@@ -63,7 +63,7 @@ Below are the steps to "Add Version" of "Test Catalog" in a Site:
 
 To install Java 8 runtime environment or Java 8 SDK in your local system, follow the standard steps listed on Oracle Website.
 
-### 5. Download QDOS.jar from QDOS Console.
+### 5. Get QDOS.jar file.
 
 There are two ways to get the QDOS.jar file which will ultimately execute test cases defined in the "Test Catalog" Version of Site.
 
