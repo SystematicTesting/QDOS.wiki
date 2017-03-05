@@ -80,7 +80,15 @@ There are two ways to get the QDOS.jar file which will ultimately execute test c
 
 ### 6. Execute Version of Test Catalog via QDOS.jar
 
-Some Steps.
+To see test automation in action like executing test cases from "Test Catalog" version of a "Site" follow below mentioned steps:
+    a. Open terminal or command prompt on your local system.
+    b. Go to folder where QDOS.jar file has been stored.
+    c. Run QDOS.jar file with command "java -jar QDOS.jar". **Please remember - filename of jar file and its local path must not contain any special characters including space**.
+    d. After running QDOS.jar file on terminal, system will open a window which will ask for a form to be filled.
+    e. Fill the form fields as described below : 
+        i. **Email** : Email address used to register your account on [QDOS Console](http://qdos.systematictesting.com/#/).
+        ii. **API Key** : API Key of the account can be fetched from QDOS Console. Simple login in QDOS Console and go to your account "Settings" menu, you will notice a sub-menu item called as "API Key". Copy the API Key from there and paste it in QDOS.jar form.
+        iii. 
 
 ### 7. Verify Test Execution Report in QDOS Console.
 
