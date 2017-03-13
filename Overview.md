@@ -27,3 +27,6 @@ Skills required to extend QDOS Framework:
 - Java
 - Selenium Web Driver
 - Maven
+
+# Want to host [QDOS Console](http://qdos.systematictesting.com) in company premise ? 
+Hosting QDOS Console in company premise is possible. Please contact on email address : sharad@systematictesting.com
