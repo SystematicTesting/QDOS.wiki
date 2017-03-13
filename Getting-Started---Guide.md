@@ -84,15 +84,31 @@ To see test automation in action like executing test cases from "Test Catalog" v
 
 1. Open terminal or command prompt on your local system.
 2. Go to folder where QDOS.jar file has been stored.
-3. Run QDOS.jar file with command "java -jar QDOS.jar". **Please remember - filename of jar file and its local path must not contain any special characters including space**.
+3. Run QDOS.jar file with command "java -jar QDOS.jar". **Please remember - filename of jar file and its location path must not contain any special characters including space**.
 4. After running QDOS.jar file on terminal, system will open a window which will ask for a form to be filled.
 5. Fill the form fields as described below : 
 
     * **Email** : Email address used to register your account on [QDOS Console](http://qdos.systematictesting.com/#/).
     * **API Key** : API Key of the account can be fetched from QDOS Console. Simple login in QDOS Console and go to your account "Settings" menu, you will notice a sub-menu item called as "API Key". Copy the API Key from there and paste it in QDOS.jar form.
-    * 
+    * **Proxy for Browser (server:port)** : This field is an optional field and only required if your system needs proxy server details to access internet. For example, sometimes your office machine is in closed network which needs proxy server details including its port number to access internet. **So to make sure Selenium Web Driver browser can access internet, its mandatory to provide proxy server details**.
+    * **Proxy for Report Collector (server:port)** : This field is an optional field and only required if your system needs proxy server details to access internet. For example, sometimes your office machine is in closed network which needs proxy server details including its port number to access internet. **So to make sure QDOS Jar can communicate with QDOS Console App, its mandatory to provide proxy server details**.
+    * **Report Collector Server URL** : QDOS Console URL must be the value of this field which is http://qdos.systematictesting.com. If your company has the QDOS Console in premise installation, then it has to be the value of your in house hosted QDOS Console App.
+    * **Tracer Window** : By default this button is set to "ON" and displays the live logs of Selenium Web Driver Testing with in QDOS Window. But it can be turned "OFF".
+    * **Operating System** : Please select your operating system on which you are running QDOS.jar.
+    * **Browser** : Please select the browser in which you want to run your automation test suite via QDOS.jar.
+    * **Site Name** : Enter the "Site Name" which you created in QDOS Console under **_STEP - 2_**.
+    * **Version Number** : Enter the "Version" of "Site Name" which you created in QDOS Console under **_STEP - 3_**.
+    * **Suite Name** : This is an optional field. If left blank, all the test suites will be executed which are stored in Site Version. If you want to run specific Test Suite, then add the test suite name as value here.
+    * **Capture Screenshot** : Please select the relevant check boxes which will take screenshot on each steps of test execution and uploads them in QDOS Console.
+6. Save the configuration by clicking "SAVE" Button for future reference.
+7. Click "RUN" button to execute the Test Suites stored inside Site Name. You will notice configured browser is in action and running your test cases and Tracer Window will be displaying live logs on your system.
 
 ### 7. Verify Test Execution Report in QDOS Console.
 
-Some Steps.
+To test execution report, you need to open QDOS Console. QDOS Console is capable of displaying live test results in it. Here are the steps to view Test Execution Report : 
+
+1. Login to [QDOS Console](http://qdos.systematictesting.com/#/) with your registered console.
+2. Click on the "Reports" Menu item from Side Bar.
+3. Select your Site.
+4. Select the Version you want to view and follow the on screen options to view the test results including screenshots.
 
